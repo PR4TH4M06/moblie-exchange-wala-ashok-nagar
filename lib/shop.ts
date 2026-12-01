@@ -22,7 +22,7 @@ export const shop = {
   city: "Nashik",
   pincode: "422012",
   mapsQuery: "SS Mobile Ashok Nagar Nashik",
-  placeId: "ChIJQ3gek5Xt3TsRzGvb3ycr6-E",
+  placeId: "ChIJHWj2wvTt3TsRRbQPjmefJqU",
   mapsEmbed: "",
   hours: "Open Daily · 10:00 AM – 10:00 PM",
   brands: [
